@@ -29,9 +29,9 @@ jobs:
       - name: Create Version Pull Request
         uses: changesets/action@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
         with:
-          version: npm run version
-          publish: npx changeset tag
-          commit: "chore: version skills"
-          title: "chore: version skills"
+          version-script: npm run version
+          publish-script: npx changeset tag
+          commit-message: "chore: version skills"
+          pr-title: "chore: version skills"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
