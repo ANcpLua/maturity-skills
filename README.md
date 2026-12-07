@@ -19,9 +19,8 @@ Claude Code:
 /plugin install maturity-skills@ancplua
 ```
 
-Codex and other agents: copy the skill folders you want from
-`skills/maturity/` into your harness's skill directory. Pick one route, not
-both.
+Other agents: copy the skill folders you want from `skills/maturity/` into
+your harness's skill directory. Pick one route, not both.
 
 ## Skills
 
@@ -59,7 +58,6 @@ both.
 ## Layout
 
 - `skills/maturity/<name>/SKILL.md`: the skill itself
-- `skills/maturity/<name>/agents/openai.yaml`: harness interface metadata
 - `docs/maturity/<name>.md`: human-facing docs page per skill
 - `.claude-plugin/`: plugin + single-plugin-marketplace manifests
 - `.changeset/` + `.github/workflows/release.yml`: changesets-driven versioning
